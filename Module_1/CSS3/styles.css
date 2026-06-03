@@ -1,0 +1,249 @@
+/* universal selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* body styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    background: #eef3ff;
+}
+
+/* sidebar */
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    background: #16213e;
+    padding: 20px;
+    position: fixed;
+
+    /* FIX: allows all 10 tasks to be visible */
+    overflow-y: auto;
+}
+
+.sidebar h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* sidebar list */
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    margin: 8px 0;   /* FIX: reduced spacing */
+}
+
+/* buttons inside sidebar */
+.sidebar ul li button {
+    width: 100%;
+    padding: 8px;
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.2);
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;   /* FIX: reduced from 30px */
+    transition: 0.3s;
+    text-align: left;
+}
+
+.sidebar ul li button:hover {
+    background: #00a8cc;
+    border-color: #00a8cc;
+}
+
+/* main content */
+.mainContent {
+    margin-left: 260px;
+    width: 100%;
+    padding: 30px;
+}
+
+/* hero section */
+.heroSection {
+    background: linear-gradient(to right, #16213e, #0f3460);
+    color: white;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0px 0px 10px gray;
+}
+
+.heroSection h1 {
+    font-size: 40px;
+}
+
+/* task container */
+.taskContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/* task cards */
+.taskCard {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px lightgray;
+    transition: 0.3s;
+}
+
+.taskCard:hover {
+    transform: translateY(-8px);
+}
+
+.taskCard h2 {
+    color: #16213e;
+    margin-bottom: 10px;
+}
+
+.taskCard p {
+    margin-top: 10px;
+    line-height: 25px;
+}
+
+/* main buttons */
+button {
+    background: #16213e;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    margin-top: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #00a8cc;
+}
+
+/* hidden content */
+.taskContent {
+    display: none;
+    margin-top: 20px;
+}
+
+/* event card */
+.eventCard {
+    background: #f5f7ff;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.eventCard img {
+    width: 100%;
+    height: 180px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* gradient box */
+.gradientBox {
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+}
+
+/* typography */
+.typographyText {
+    font-size: 18px;
+    letter-spacing: 1px;
+    line-height: 30px;
+}
+
+/* event list */
+.eventList {
+    margin-left: 20px;
+    line-height: 30px;
+}
+
+/* table styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid gray;
+    padding: 10px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background: #eef3ff;
+}
+
+/* form */
+.formBox {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formBox input {
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+.formBox input:focus {
+    outline: 3px solid #00d4ff;
+}
+
+/* multiple columns */
+.multiColumn {
+    column-count: 2;
+    column-gap: 30px;
+    column-rule: 1px solid gray;
+    line-height: 28px;
+}
+
+/* responsive cards */
+.responsiveCards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* media query */
+@media screen and (max-width:768px) {
+
+    body {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .mainContent {
+        margin-left: 0;
+    }
+
+    .taskContainer {
+        grid-template-columns: 1fr;
+    }
+
+    .multiColumn {
+        column-count: 1;
+    }
+
+    .heroSection h1 {
+        font-size: 28px;
+    }
+}

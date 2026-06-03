@@ -1,0 +1,114 @@
+/* Body Style */
+
+body {
+
+    background-color: #e6f2ff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+
+/* Main Heading Styles */
+
+h1 {
+
+    text-align: center;
+    font-size: 40px;
+}
+
+
+/* Sub Heading Styles */
+
+h2 {
+
+    color: darkblue;
+    text-align: center;
+}
+
+
+/* Paragraph Styles */
+
+p {
+
+    text-align: center;
+    font-size: 18px;
+}
+
+
+/* Event Card Styles */
+
+.event {
+
+    background-color: white;
+    width: 300px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0px 0px 5px gray;
+}
+/* Event card hover */
+
+.event {
+
+    transition: 0.3s;
+}
+
+.event:hover {
+
+    background-color: lightyellow;
+
+    transform: scale(1.05);
+}
+
+
+/* Event title hover */
+
+.event h3:hover {
+
+    color: green;
+
+    cursor: pointer;
+}
+.top-nav{
+    position: fixed;
+    top: 15px;
+    right: 15px;
+
+    display: flex;
+    gap: 10px;
+
+    z-index: 1000;
+}
+
+.top-nav button{
+    background: #16213e;   /* dark blue */
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.top-nav button:hover{
+    background: #00a8cc;
+    transform: translateY(-2px);
+}
+
+
+/* Style for Main CTA Button */
+
+button {
+
+    background-color: #007BFF;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    display: block;
+    margin: 20px auto;
+    font-size: 16px;
+}

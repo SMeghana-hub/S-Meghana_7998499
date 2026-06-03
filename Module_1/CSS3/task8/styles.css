@@ -1,0 +1,211 @@
+/* universal selector */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* body styles */
+
+body{
+
+    font-family:Arial;
+
+    background-color:#eef5ff;
+
+    padding:20px;
+}
+
+
+/* main header */
+
+#mainHeader{
+
+    background-color:darkblue;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+    border-radius:10px;
+}
+
+
+/* heading styles */
+
+h2{
+
+    text-align:center;
+
+    margin-top:30px;
+
+    color:darkred;
+}
+
+
+/* events container */
+
+.eventsContainer{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    margin-top:20px;
+}
+
+
+/* event cards */
+
+.eventCard{
+
+    background-color:white;
+
+    width:300px;
+
+    padding:20px;
+
+    margin:20px;
+
+    border:3px solid darkblue;
+
+    border-radius:10px;
+
+    text-align:center;
+}
+
+
+/* form box */
+
+.formBox{
+
+    width:300px;
+
+    margin:30px auto;
+
+    padding:20px;
+
+    background-color:white;
+
+    border-radius:10px;
+}
+
+
+/* input fields */
+
+.formBox input{
+
+    width:100%;
+
+    padding:10px;
+
+    margin-top:15px;
+
+    border:1px solid gray;
+}
+
+
+/* input outline */
+
+.formBox input:focus{
+
+    outline:3px solid orange;
+}
+
+
+/* button styles */
+
+button{
+
+    margin-top:20px;
+
+    padding:10px 15px;
+
+    background-color:green;
+
+    color:white;
+
+    border:none;
+
+    border-radius:5px;
+
+    cursor:pointer;
+}
+
+
+/* success message */
+
+#successMessage{
+
+    display:none;
+
+    color:green;
+
+    text-align:center;
+
+    margin-top:20px;
+
+    font-size:20px;
+
+    font-weight:bold;
+}
+
+
+/* visibility hidden example */
+
+.hiddenBox{
+
+    visibility:hidden;
+
+    background-color:yellow;
+
+    padding:15px;
+
+    margin-top:20px;
+}
+
+
+/* display none example */
+
+.noneBox{
+
+    display:none;
+
+    background-color:lightblue;
+
+    padding:15px;
+
+    margin-top:20px;
+}
+.top-nav{
+    position: fixed;
+    top: 15px;
+    right: 15px;
+
+    display: flex;
+    gap: 10px;
+
+    z-index: 1000;
+}
+
+.top-nav button{
+    background: #16213e;   /* dark blue */
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.top-nav button:hover{
+    background: #00a8cc;
+    transform: translateY(-2px);
+}

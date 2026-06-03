@@ -1,0 +1,109 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Segoe UI',sans-serif;
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    linear-gradient(
+        135deg,
+        #8e2de2,
+        #4a00e0
+    );
+}
+
+.container{
+
+    width:700px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1{
+
+    color:#4a00e0;
+
+    margin-bottom:20px;
+}
+
+.card{
+
+    background:#f5f3ff;
+
+    padding:20px;
+
+    border-radius:12px;
+
+    margin-bottom:20px;
+
+    border-left:6px solid #4a00e0;
+}
+
+.card h2{
+
+    color:#4a00e0;
+
+    margin-bottom:10px;
+}
+
+.buttons{
+
+    margin-bottom:20px;
+}
+
+button{
+
+    padding:12px 18px;
+
+    margin:8px;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    color:white;
+
+    background:#4a00e0;
+}
+
+button:hover{
+
+    background:#3700b3;
+}
+
+.benefit{
+
+    background:#eef2ff;
+
+    padding:15px;
+
+    border-radius:10px;
+}
+
+.benefit h3{
+
+    color:#4a00e0;
+
+    margin-bottom:10px;
+}

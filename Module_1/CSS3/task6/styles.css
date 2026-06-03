@@ -1,0 +1,273 @@
+/* universal selector */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* body styles */
+
+body{
+
+    font-family:Arial;
+
+    background-color:#eef5ff;
+
+    padding:20px;
+}
+
+
+/* main header styles */
+
+#mainHeader{
+
+    background-color:darkblue;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+    border-radius:10px;
+}
+
+
+/* navigation menu */
+
+.navMenu{
+
+    list-style-type:none;
+
+    text-align:center;
+
+    margin-top:20px;
+}
+
+
+/* navigation list items */
+
+.navMenu li{
+
+    display:inline-block;
+
+    margin:10px;
+
+    padding:10px;
+}
+
+
+/* navigation links */
+
+.navMenu a{
+
+    text-decoration:none;
+
+    color:blue;
+
+    font-weight:bold;
+}
+
+
+/* link styles */
+
+a:link{
+
+    color:blue;
+}
+
+
+a:hover{
+
+    color:red;
+
+    text-decoration:underline;
+}
+
+
+a:active{
+
+    color:green;
+}
+
+
+a:visited{
+
+    color:purple;
+}
+
+
+/* h2 styles */
+
+h2{
+
+    text-align:center;
+
+    margin-top:30px;
+
+    color:darkred;
+}
+
+
+/* info paragraph */
+
+.info{
+
+    text-align:center;
+
+    margin-top:20px;
+
+    font-size:18px;
+}
+
+
+/* event list styles */
+
+.eventList{
+
+    list-style-type:square;
+
+    list-style-position:inside;
+
+    width:350px;
+
+    margin:20px auto;
+}
+
+
+/* event list items */
+
+.eventList li{
+
+    background-color:white;
+
+    margin:10px 0;
+
+    padding:10px;
+
+    border-radius:5px;
+}
+
+
+/* events container */
+
+.eventsContainer{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+    margin-top:20px;
+}
+
+
+/* event card styles */
+
+.eventCard{
+
+    background-color:white;
+
+    width:320px;
+
+    padding:15px;
+
+    margin:20px;
+
+    border-radius:10px;
+
+    text-align:center;
+
+    box-shadow:0px 0px 5px gray;
+}
+
+
+/* event card images */
+
+.eventCard img{
+
+    width:100%;
+
+    height:200px;
+
+    object-fit:cover;
+
+    border-radius:10px;
+}
+
+
+/* gallery section */
+
+.gallery{
+
+    text-align:center;
+
+    margin-top:20px;
+}
+
+
+/* gallery images */
+
+.gallery img{
+
+    margin:10px;
+
+    border-radius:10px;
+
+    width:250px;
+
+    height:180px;
+
+    object-fit:cover;
+}
+
+
+/* contact box */
+
+.contactBox{
+
+    background-color:white;
+
+    width:350px;
+
+    margin:30px auto;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    text-align:center;
+
+    box-shadow:0px 0px 5px gray;
+}
+.top-nav{
+    position: fixed;
+    top: 15px;
+    right: 15px;
+
+    display: flex;
+    gap: 10px;
+
+    z-index: 1000;
+}
+
+.top-nav button{
+    background: #16213e;   /* dark blue */
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.top-nav button:hover{
+    background: #00a8cc;
+    transform: translateY(-2px);
+}

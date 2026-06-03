@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+.full-bg {
+    background: url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d")
+    no-repeat center center/cover;
+    height: 100vh;
+}
+
+.full-height {
+    height: 100vh;
+}
+
+.content-box {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.btn-custom {
+    background: #0d6efd;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 25px;
+}
+
+.btn-custom:hover {
+    background: #084298;
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration API Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🚀 Community Event Registration</h1>
+
+        <form id="registrationForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter Your Email"
+                required
+            >
+
+            <select id="event">
+
+                <option value="">
+                    Select Event
+                </option>
+
+                <option>
+                    Music Festival
+                </option>
+
+                <option>
+                    Coding Workshop
+                </option>
+
+                <option>
+                    Food Carnival
+                </option>
+
+            </select>
+
+            <button type="submit">
+                Register
+            </button>
+
+        </form>
+
+        <div id="loading"></div>
+
+        <div id="message"></div>
+
+    </div>
+
+    <script src="main.js"></script>
+
+</body>
+</html>

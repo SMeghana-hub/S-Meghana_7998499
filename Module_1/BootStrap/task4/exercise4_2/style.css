@@ -1,0 +1,27 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(to right, #eef5ff, #ffffff);
+}
+
+.title {
+    text-align: center;
+    color: #0d6efd;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.box {
+    background: white;
+    padding: 40px;
+    text-align: center;
+    border-radius: 12px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+    background: #0d6efd;
+    color: white;
+}

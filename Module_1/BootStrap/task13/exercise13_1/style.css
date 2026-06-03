@@ -1,0 +1,9 @@
+body {
+    background-color: #99d0eb;
+    font-family: Arial;
+}
+
+.box {
+    border-radius: 8px;
+    font-weight: bold;
+}

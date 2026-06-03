@@ -1,0 +1,18 @@
+body {
+    background-color: #f4f6f9;
+}
+
+h2 {
+    color: darkblue;
+    text-align: center;
+}
+
+.btn-custom {
+    background-color: #ff5722;
+    color: white;
+    border-radius: 10px;
+}
+
+.btn-custom:hover {
+    background-color: #e64a19;
+}

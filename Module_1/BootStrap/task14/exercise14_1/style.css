@@ -1,0 +1,12 @@
+body {
+    background-color: #95c4f2;
+    font-family: Arial;
+}
+
+.box {
+    margin: 10px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: white;
+}

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Box Model and Layout</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <!-- main heading -->
+
+    <div id="mainHeader">
+
+        <h1>
+            Local Community Event Portal
+        </h1>
+
+    </div>
+
+
+    <!-- events section -->
+
+    <h2>
+        Upcoming Events
+    </h2>
+
+
+    <!-- events container -->
+
+    <div class="eventsContainer">
+
+
+        <!-- event 1 -->
+
+        <div class="eventCard">
+
+            <h3>
+                Tree Plantation Drive
+            </h3>
+
+            <p>
+                Date : 12 June 2026
+            </p>
+
+        </div>
+
+
+        <!-- event 2 -->
+
+        <div class="eventCard">
+
+            <h3>
+                Free Health Camp
+            </h3>
+
+            <p>
+                Date : 18 June 2026
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- form section -->
+
+    <h2>
+        Registration Form
+    </h2>
+
+
+    <!-- form -->
+
+    <form class="formBox" onsubmit="showMessage(event)">
+
+        <input type="text" placeholder="Enter your name" required>
+
+        <input type="email" placeholder="Enter your email" required>
+
+        <button type="submit">
+            Register
+        </button>
+
+    </form>
+
+
+    <!-- success message -->
+
+    <p id="successMessage">
+
+        Registration Successful!
+
+    </p>
+
+
+    <!-- javascript -->
+
+    <script>
+
+        function showMessage(event){
+
+            event.preventDefault();
+
+            document.getElementById("successMessage").style.display="block";
+        }
+
+    </script>
+
+
+    <!-- visibility hidden -->
+
+    <div class="hiddenBox">
+
+        This box uses visibility:hidden
+
+    </div>
+
+
+    <!-- display none -->
+
+    <div class="noneBox">
+
+        This box uses display:none
+
+    </div>
+    <div class="top-nav">
+
+    <button onclick="location.href='../task7/index7.html'">⬅ Prev</button>
+
+    <button onclick="location.href='../index.html'">🏠 Home</button>
+
+    <button onclick="location.href='../task9/index.html'">Next ➡</button>
+
+</div>
+
+</body>
+
+</html>

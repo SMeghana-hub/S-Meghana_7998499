@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+.sidebar {
+    background: #0d6efd;
+    color: white;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.logo {
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.nav-item {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.nav-item:hover {
+    background: rgba(255,255,255,0.2);
+    border-radius: 5px;
+}
+
+.content {
+    padding: 30px;
+    background: #f8f9fa;
+    min-height: 100vh;
+}
+
+.card-box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Events Live Feed</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🚀 Community Events Live Feed</h1>
+        <p>Loading event data from API</p>
+    </header>
+
+    <div class="button-area">
+
+        <button onclick="loadEventsWithPromises()">
+            Load Using Promises
+        </button>
+
+        <button onclick="loadEventsAsync()">
+            Load Using Async/Await
+        </button>
+
+    </div>
+
+    <div id="spinner" class="spinner"></div>
+
+    <section id="eventContainer"></section>
+
+    <script src="main.js"></script>
+
+</body>
+</html>

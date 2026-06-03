@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Testing Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🐞 Registration Testing Dashboard</h1>
+
+        <form id="registrationForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter Email"
+                required
+            >
+
+            <select id="event">
+
+                <option value="">
+                    Select Event
+                </option>
+
+                <option>
+                    Music Festival
+                </option>
+
+                <option>
+                    Coding Workshop
+                </option>
+
+                <option>
+                    Career Guidance
+                </option>
+
+            </select>
+
+            <button type="submit">
+                Test Registration
+            </button>
+
+        </form>
+
+        <div id="message"></div>
+
+    </div>
+
+    <script src="main.js"></script>
+
+</body>
+</html>

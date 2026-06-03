@@ -1,0 +1,15 @@
+body {
+    background-color: #9bc4f5;
+    font-family: Arial;
+}
+
+.sidebar {
+    background-color: #84e0ee;
+    border-right: 1px solid #ddd;
+    min-height: 100vh;
+    padding: 40px;
+}
+
+.content {
+    padding: 60px;
+}

@@ -1,0 +1,15 @@
+body {
+    background-color:#faf5f3;
+    font-family: Arial;
+}
+
+.price-box {
+    border: 1px solid #f28fc7;
+    border-radius: 10px;
+    background-color: rgb(227, 151, 151);
+    transition: 0.2s;
+}
+
+.price-box:hover {
+    transform: scale(1.03);
+}

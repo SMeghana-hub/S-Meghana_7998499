@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>
+        Task 10 - Debugging with Chrome DevTools
+    </title>
+
+    <style>
+
+        body {
+            background-color: #eef4ff;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 55%;
+            margin: 40px auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0px 0px 10px lightgray;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1e3a5f;
+        }
+
+        p {
+            font-size: 18px;
+            text-align: center;
+        }
+
+        button {
+            display: block;
+            margin: 20px auto;
+            background-color: #1e3a5f;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #16304d;
+        }
+
+        #output {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: bold;
+            color: green;
+        }
+
+        .debug-box {
+            background-color: #f4f8fb;
+            padding: 20px;
+            border-left: 5px solid #1e3a5f;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>
+            Debugging with Chrome DevTools
+        </h1>
+
+        <p>
+            Click the button to test debugging
+            and console logging.
+        </p>
+
+        <!-- Button -->
+
+        <button onclick="checkDebug()">
+
+            Run Debugging Test
+
+        </button>
+
+        <!-- Output -->
+
+        <p id="output"></p>
+
+        <!-- Debug Instructions -->
+
+        <div class="debug-box">
+
+            <h3>
+                Debugging Practice
+            </h3>
+
+            <ul>
+
+                <li>
+                    Right Click → Inspect
+                </li>
+
+                <li>
+                    Modify CSS styles live
+                    inside Elements tab
+                </li>
+
+                <li>
+                    Open Console tab
+                    to view logs
+                </li>
+
+                <li>
+                    Open Sources tab
+                    and add breakpoints
+                </li>
+
+                <li>
+                    Reload page
+                    to watch variable values
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        function checkDebug() {
+
+            let eventName =
+                "Community Music Festival";
+
+            let seats =
+                150;
+
+            console.log(
+                "Event Name:",
+                eventName
+            );
+
+            console.log(
+                "Available Seats:",
+                seats
+            );
+
+            document.getElementById("output")
+                .innerHTML =
+
+                "Debugging Successful! Check Console Tab.";
+
+        }
+
+    </script>
+
+</body>
+
+</html>

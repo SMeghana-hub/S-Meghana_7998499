@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>
+        Task 6 - Event Feedback with Events Handling
+    </title>
+
+    <style>
+
+        body {
+            background-color: #eef4ff;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 50%;
+            margin: 30px auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0px 0px 10px lightgray;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1e3a5f;
+        }
+
+        h2 {
+            color: #1e3a5f;
+        }
+
+        .question-box {
+            background-color: #f4f8fb;
+            padding: 20px;
+            border-left: 5px solid #1e3a5f;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        ul li {
+            margin: 10px 0;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 95%;
+            padding: 10px;
+            margin-top: 8px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border: 1px solid gray;
+            font-size: 16px;
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        button {
+            background-color: #1e3a5f;
+            color: white;
+            padding: 12px 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #16304d;
+        }
+
+        #feeDisplay,
+        #phoneMessage,
+        #charCount,
+        #confirmation {
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        img {
+            width: 250px;
+            border-radius: 10px;
+            border: 3px solid #1e3a5f;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>
+            Local Community Event Feedback
+        </h1>
+
+        <!-- Phone Number -->
+
+        <label>
+            Phone Number
+        </label>
+
+        <input type="text"
+               id="phone"
+               placeholder="Enter 10 digit phone number"
+               onblur="validatePhone()">
+
+        <p id="phoneMessage"></p>
+
+        <!-- Event Selection -->
+
+        <label>
+            Select Event
+        </label>
+
+        <select onchange="showEvent(this.value)">
+
+            <option value="">
+                Choose Event
+            </option>
+
+            <option value="arts">
+                Arts and Creativity
+            </option>
+
+            <option value="awareness">
+                Awareness Program
+            </option>
+
+            <option value="sports">
+                Sports Competition
+            </option>
+
+            <option value="cultural Dance">
+                Cultural Dance Competition
+            </option>
+
+            <option value="music Festival">
+                Music Festival Competition
+            </option>
+
+            <option value="food Donation">
+                Food Donation program
+            </option>
+
+        </select>
+
+        <p id="feeDisplay"></p>
+
+        <!-- Feedback -->
+
+        <label>
+            Feedback
+        </label>
+
+        <textarea rows="5"
+                  placeholder="Enter your feedback..."
+                  onkeyup="countCharacters()"
+                  id="feedback"></textarea>
+
+        <p id="charCount">
+            Characters: 0
+        </p>
+
+        <!-- Event Image -->
+
+        <h3>
+            Selected Event Poster
+        </h3>
+
+        <img src="images/default.jpg"
+             id="eventImage"
+             ondblclick="enlargeImage()">
+
+        <br><br>
+
+        <!-- Button -->
+
+        <button onclick="showConfirmation()">
+            Submit Feedback
+        </button>
+
+        <p id="confirmation"></p>
+
+    </div>
+
+    <script>
+
+        function validatePhone() {
+
+            let phone =
+                document.getElementById("phone").value;
+
+            let message =
+                document.getElementById("phoneMessage");
+
+            if (phone.length == 10) {
+
+                message.innerHTML =
+                    "Valid Phone Number";
+
+                message.style.color = "green";
+
+            }
+
+            else {
+
+                message.innerHTML =
+                    "Enter Valid 10 Digit Number";
+
+                message.style.color = "red";
+
+            }
+
+        }
+
+        function showEvent(eventType) {
+
+            let image =
+                document.getElementById("eventImage");
+
+            let feeText =
+                document.getElementById("feeDisplay");
+
+            if(eventType == "arts") {
+
+                feeText.innerHTML =
+                    "Selected Event Fee: ₹200";
+
+                image.src =
+                    "images/arts and creativity.jpg";
+
+            }
+
+            else if(eventType == "awareness") {
+
+                feeText.innerHTML =
+                    "Selected Event Fee: ₹150";
+
+                image.src =
+                    "images/mental health.jpg";
+
+            }
+
+            else if(eventType == "sports") {
+
+                feeText.innerHTML =
+                    "Selected Event Fee: ₹300";
+
+                image.src =
+                    "images/youth sports.jpg";
+
+            }
+            else if(eventType == "cultural Dance") {
+
+                feeText.innerHTML =
+                    "Selected Event Fee: ₹200";
+
+                image.src =
+                    "images/cultural Dance.jpg";
+
+            }
+            else if(eventType == "music Festival") {
+
+                feeText.innerHTML =
+                    "Selected Event Fee: ₹100";
+
+                image.src =
+                    "images/music Festival.jpg";
+
+            }
+            else if(eventType == "food Donation") {
+
+                feeText.innerHTML =
+                    "Selected Event Fee: ₹50";
+
+                image.src =
+                    "images/food Donation.jpg";
+
+            }
+
+        }
+
+        function showConfirmation() {
+
+            document.getElementById("confirmation")
+                .innerHTML =
+                "Feedback Submitted Successfully!";
+
+        }
+
+        function enlargeImage() {
+
+            let image =
+                document.getElementById("eventImage");
+
+            image.style.width = "400px";
+
+        }
+
+        function countCharacters() {
+
+            let text =
+                document.getElementById("feedback").value;
+
+            document.getElementById("charCount")
+                .innerHTML =
+                "Characters: " + text.length;
+
+        }
+
+    </script>
+    <a href="index.html" class="back-btn">⬅ Back to Home</a>
+
+
+</body>
+
+</html>

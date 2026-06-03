@@ -1,0 +1,81 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:
+    linear-gradient(
+        to right,
+        #667eea,
+        #764ba2
+    );
+    min-height:100vh;
+    padding:30px;
+}
+
+header{
+    text-align:center;
+    color:white;
+    margin-bottom:30px;
+}
+
+header h1{
+    font-size:38px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:18px;
+}
+
+#eventContainer{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+}
+
+.event-card{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:
+    0 8px 20px rgba(0,0,0,0.15);
+
+    transition:0.3s;
+}
+
+.event-card:hover{
+    transform:translateY(-8px);
+}
+
+.event-title{
+    color:#4f46e5;
+    margin-bottom:10px;
+}
+
+.status{
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.available{
+    color:green;
+}
+
+.full{
+    color:red;
+}
+
+.details{
+    background:#f8fafc;
+    padding:10px;
+    border-radius:8px;
+}
+
+.details p{
+    margin:5px 0;
+}

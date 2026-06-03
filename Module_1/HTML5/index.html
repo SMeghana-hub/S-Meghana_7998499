@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>HTML5 Exercises</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef4ff;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 85%;
+            margin: 30px auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1e3a5f;
+        }
+
+        .task-card {
+            background-color: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 12px;
+            box-shadow: 0px 0px 10px lightgray;
+        }
+
+        .task-card h2 {
+            color: #2d5d8a;
+        }
+        .question-box {
+            background-color: #f4f8fb;
+            padding: 20px;
+            border-left: 5px solid #2d5d8a;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        .open-btn {
+            display: inline-block;
+            margin-top: 10px;
+            background-color: #1e3a5f;
+            color: white;
+            padding: 10px 15px;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Local Community Event Portal</h1>
+
+        <!-- Task 1 -->
+        <div class="question-box">
+
+            <h2>Task 1: HTML5 Base Template</h2>
+
+            <p>
+                Create the HTML5 base structure using
+                semantic tags and comments.
+            </p>
+            <p><strong>Question:</strong></p>
+
+            <ul>
+
+                <li>
+                    Use &lt;!DOCTYPE html&gt;,
+                    &lt;html lang="en"&gt;,
+                    &lt;meta charset="UTF-8"&gt;
+                </li>
+
+                <li>
+                    Add comments to label sections like
+                    "Navigation", "Main", "Footer"
+                </li>
+
+                <li>
+                    Save as index.html and open it in Chrome
+                </li>
+
+                <li>
+                    Inspect the document structure in Chrome Dev Tools
+                </li>
+
+            </ul>
+
+
+            <a href="task1.html" class="open-btn">
+                Open Task 1
+            </a>
+
+        </div>
+
+        <!-- Task 2 -->
+        <div class="question-box">
+
+            <h2>Task 2: Navigation and Linking</h2>
+
+            <p>
+                Create navigation links between
+                Home, Events, and Contact sections.
+            </p>
+            <p><strong>Question:</strong></p>
+
+            <ul>
+
+                <li>
+                    Use &lt;nav&gt; with anchor tags
+                    &lt;a href="#events"&gt;Events&lt;/a&gt;
+                </li>
+
+                <li>
+                    Define matching IDs for each section like
+                    &lt;section id="events"&gt;
+                </li>
+
+                <li>
+                    Add a link to an external help document using
+                    &lt;a href="help.html" target="_blank"&gt;
+                </li>
+
+            </ul>
+
+            <a href="task2.html" class="open-btn">
+                Open Task 2
+            </a>
+
+        </div>
+
+        <div class="question-box">
+            <h2>
+            Task 3: Welcome Message with Styling and ID/Class
+            </h2>
+
+            <p><strong>Question:</strong></p>
+
+            <ul>
+
+                <li>
+                    Use &lt;div id="welcomeBanner"&gt;
+                    and apply a blue background via internal CSS
+                </li>
+
+                <li>
+                    Use inline styles for a special offer
+                    &lt;span&gt;
+                </li>
+
+                <li>
+                    Apply the .highlight class to certain
+                    elements for visual emphasis
+                </li>
+
+            </ul>
+            <a href="task3.html" class="open-btn">
+                Open Task 3
+            </a>
+
+        </div>
+
+        <div class="question-box">
+            <h2>
+            Task 4: Image Gallery for Community Events
+        </h2>
+
+            <p><strong>Question:</strong></p>
+
+            <ul>
+
+                <li>
+                    Use a &lt;table&gt; with 2 rows and 3 columns
+                    of &lt;img&gt; tags
+                </li>
+
+                <li>
+                    Include alt, title, and style each image
+                    with borders using a class
+                </li>
+
+                <li>
+                    Add a caption to describe each event
+                </li>
+
+            </ul>
+            <a href="task4.html" class="open-btn">
+                Open Task 4
+            </a>
+
+        </div>
+
+        <!-- Task 5 -->
+<div class="question-box">
+
+    <h2>
+        Task 5: Event Registration Form
+    </h2>
+
+    <p>
+        Create an event registration form using
+        different HTML5 input fields and validation.
+    </p>
+
+    <p><strong>Question:</strong></p>
+
+    <ul>
+
+        <li>
+            Include fields: name (text), email (email),
+            date (date), event type (select),
+            message (textarea)
+        </li>
+
+        <li>
+            Add placeholder, required, and autofocus
+        </li>
+
+        <li>
+            Display a confirmation message using
+            &lt;output&gt; when the form is submitted
+        </li>
+
+        <li>
+            Style the form using CSS
+        </li>
+
+    </ul>
+
+    <a href="task5.html" class="open-btn">
+        Open Task 5
+    </a>
+
+</div>
+        <!-- Task 6 -->
+<div class="question-box">
+
+    <h2>
+        Task 6: Event Feedback with Events Handling
+    </h2>
+
+    <p>
+        Create interactive event handling using
+        blur, change, click, double-click,
+        and keyboard events.
+    </p>
+
+    <p><strong>Question:</strong></p>
+
+    <ul>
+
+        <li>
+            Use onblur to validate a phone number field
+        </li>
+
+        <li>
+            Use onchange on a dropdown to display
+            the selected event fee
+        </li>
+
+        <li>
+            Use onclick on a submit button
+            to show a confirmation
+        </li>
+
+        <li>
+            Use ondblclick on an image to enlarge it
+        </li>
+
+        <li>
+            Capture key events in the feedback
+            textarea and count characters
+        </li>
+
+    </ul>
+
+    <a href="task6.html" class="open-btn">
+        Open Task 6
+    </a>
+
+</div>
+
+        <!-- Task 7 -->
+<!-- Task 7 -->
+<div class="question-box">
+
+    <h2>
+        Task 7: Video Invite with Media Events
+    </h2>
+
+    <p>
+        Create a promotional event video section
+        using HTML5 media events.
+    </p>
+
+    <p><strong>Question:</strong></p>
+
+    <ul>
+
+        <li>
+            Insert a &lt;video&gt; element
+            with source and controls
+        </li>
+
+        <li>
+            Use oncanplay to display a message
+            like "Video ready to play"
+        </li>
+
+        <li>
+            Use onbeforeunload to warn users
+            if they try to leave the form page unfinished
+        </li>
+
+    </ul>
+
+    <a href="task7.html" class="open-btn">
+        Open Task 7
+    </a>
+
+</div>
+<!-- Task 8 -->
+<div class="question-box">
+
+    <h2>
+        Task 8: Saving User Preferences
+    </h2>
+
+    <p>
+        Store and manage user event preferences
+        using localStorage and sessionStorage.
+    </p>
+
+    <p><strong>Question:</strong></p>
+
+    <ul>
+
+        <li>
+            Save selected event type in localStorage
+        </li>
+
+        <li>
+            On reload, retrieve and pre-select it
+        </li>
+
+        <li>
+            Add a "Clear Preferences" button
+            that clears both localStorage and sessionStorage
+        </li>
+
+    </ul>
+
+    <a href="task8.html" class="open-btn">
+        Open Task 8
+    </a>
+
+</div>
+
+<!-- Task 9 -->
+<div class="question-box">
+
+    <h2>
+        Task 9: Geolocation for Event Mapping
+    </h2>
+
+    <p>
+        Locate nearby events using geolocation API.
+    </p>
+
+    <p><strong>Question:</strong></p>
+
+    <ul>
+
+        <li>
+            Create a button
+            “Find Nearby Events”
+        </li>
+
+        <li>
+            On click, use
+            getCurrentPosition
+            to get and display coordinates
+        </li>
+
+        <li>
+            Handle permission denial
+            and timeouts
+        </li>
+
+        <li>
+            Use high accuracy options
+        </li>
+
+    </ul>
+
+    <a href="task9.html" class="open-btn">
+        Open Task 9
+    </a>
+
+</div>
+
+<!-- Task 10 -->
+<div class="question-box">
+
+    <h2>
+        Task 10: Debugging with Chrome DevTools
+    </h2>
+
+    <p>
+        Practice debugging layouts and scripts
+        using Chrome DevTools and VS Code.
+    </p>
+
+    <p><strong>Question:</strong></p>
+
+    <ul>
+
+        <li>
+            Use “Inspect Element”
+            to modify styles and experiment live
+        </li>
+
+        <li>
+            Use the Console tab
+            to view logs from your
+            &lt;script&gt;
+        </li>
+
+        <li>
+            Add breakpoints in JavaScript
+            and reload the page to watch variable values
+        </li>
+
+    </ul>
+
+    <a href="task10.html" class="open-btn">
+        Open Task 10
+    </a>
+
+</div>
+
+
+    </div>
+
+</body>
+
+</html>

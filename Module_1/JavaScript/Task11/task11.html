@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🎉 Event Registration Portal</h1>
+
+        <form id="registrationForm">
+
+            <div class="input-group">
+
+                <label>Full Name</label>
+
+                <input
+                    type="text"
+                    name="username"
+                    placeholder="Enter your name"
+                >
+
+                <small id="nameError"></small>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Email Address</label>
+
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Enter your email"
+                >
+
+                <small id="emailError"></small>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Select Event</label>
+
+                <select name="eventName">
+
+                    <option value="">
+                        Choose an Event
+                    </option>
+
+                    <option>
+                        Music Festival
+                    </option>
+
+                    <option>
+                        JavaScript Workshop
+                    </option>
+
+                    <option>
+                        Career Guidance
+                    </option>
+
+                </select>
+
+                <small id="eventError"></small>
+
+            </div>
+
+            <button type="submit">
+                Register Now
+            </button>
+
+        </form>
+
+        <div id="successMessage"></div>
+
+    </div>
+
+    <script src="main.js"></script>
+
+</body>
+</html>

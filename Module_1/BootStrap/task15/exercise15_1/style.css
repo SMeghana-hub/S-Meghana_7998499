@@ -1,0 +1,9 @@
+body {
+    background-color: #eef2f2;
+    font-family: Arial;
+}
+
+.profile-img {
+    padding: 5px;
+    background-color: white;
+}

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>
+        Task 9 - Geolocation for Event Mapping
+    </title>
+
+    <style>
+
+        body {
+            background-color: #eef4ff;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 50%;
+            margin: 40px auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0px 0px 10px lightgray;
+            text-align: center;
+        }
+
+        h1 {
+            color: #1e3a5f;
+        }
+
+        button {
+            background-color: #1e3a5f;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #16304d;
+        }
+
+        #location {
+            margin-top: 25px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #2d5d8a;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>
+            Nearby Community Events
+        </h1>
+
+        <p>
+            Click the button to find nearby events
+            using your current location.
+        </p>
+
+        <!-- Button -->
+
+        <button onclick="findLocation()">
+
+            Find Nearby Events
+
+        </button>
+
+        <!-- Location Result -->
+
+        <p id="location"></p>
+
+    </div>
+
+    <script>
+
+        function findLocation() {
+
+            let output =
+                document.getElementById("location");
+
+            // Check browser support
+
+            if(navigator.geolocation) {
+
+                navigator.geolocation.getCurrentPosition(
+
+                    showPosition,
+                    showError,
+
+                    {
+                        enableHighAccuracy: true,
+                        timeout: 10000,
+                        maximumAge: 0
+                    }
+
+                );
+
+            }
+
+            else {
+
+                output.innerHTML =
+                    "Geolocation is not supported in this browser.";
+
+            }
+
+        }
+
+        // Display coordinates
+
+        function showPosition(position) {
+
+            let latitude =
+                position.coords.latitude;
+
+            let longitude =
+                position.coords.longitude;
+
+            document.getElementById("location")
+                .innerHTML =
+
+                "Latitude: " + latitude +
+                "<br><br>" +
+                "Longitude: " + longitude +
+                "<br><br>" +
+                "Nearest event location found successfully.";
+
+        }
+
+        // Handle errors
+
+        function showError(error) {
+
+            let output =
+                document.getElementById("location");
+
+            if(error.code == 1) {
+
+                output.innerHTML =
+                    "Location permission denied.";
+
+            }
+
+            else if(error.code == 2) {
+
+                output.innerHTML =
+                    "Location information unavailable.";
+
+            }
+
+            else if(error.code == 3) {
+
+                output.innerHTML =
+                    "Request timed out.";
+
+            }
+
+            else {
+
+                output.innerHTML =
+                    "Unknown error occurred.";
+
+            }
+
+        }
+
+    </script>
+    <a href="index.html" class="back-btn">⬅ Back to Home</a>
+
+
+</body>
+
+</html>

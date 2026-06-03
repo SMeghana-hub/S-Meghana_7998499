@@ -1,0 +1,77 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    min-height:100vh;
+    background:
+    linear-gradient(
+        135deg,
+        #1e3c72,
+        #2a5298
+    );
+    padding:30px;
+}
+
+header{
+    text-align:center;
+    color:white;
+    margin-bottom:35px;
+}
+
+header h1{
+    margin-bottom:10px;
+}
+
+.event-container{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:
+    0 10px 20px rgba(0,0,0,0.15);
+}
+
+.card h2{
+    color:#1e3c72;
+    margin-bottom:10px;
+}
+
+.card p{
+    margin:8px 0;
+    color:#444;
+}
+
+.buttons{
+    margin-top:15px;
+}
+
+button{
+    border:none;
+    padding:10px 15px;
+    border-radius:6px;
+    cursor:pointer;
+    color:white;
+    margin-right:10px;
+}
+
+.register{
+    background:#16a34a;
+}
+
+.cancel{
+    background:#dc2626;
+}
+
+button:hover{
+    opacity:0.9;
+}

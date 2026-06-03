@@ -1,0 +1,11 @@
+body {
+    background-color: #e0f8ba;
+    font-family: Arial;
+}
+
+.card-box {
+    width: 350px;
+    padding: 25px;
+    text-align: center;
+    background-color: rgb(144, 194, 241);
+}
